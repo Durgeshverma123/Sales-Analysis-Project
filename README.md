@@ -62,6 +62,8 @@ Sales_Analysis_Project/
    `pip install pandas numpy matplotlib seaborn`
 4. Open `Sales_Analysis.ipynb`.
 5. Run all cells.
+## Sales Dashboard
 
+![Sales Dashboard](Sales_Dashboard.png)
 ## Conclusion
 This project demonstrates practical data analysis and visualization skills using Python.
